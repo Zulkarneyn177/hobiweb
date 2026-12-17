@@ -2,6 +2,12 @@
 
 Tek sayfalık, bağımlılıksız tanıtım sitesi. Mobilde ve masaüstünde uyumlu çalışır.
 
+## Yayın adresi
+
+https://zulkarneyn177.github.io/hobiweb/
+
+Kaynak deposu: https://github.com/Zulkarneyn177/hobiweb
+
 ## Dosyalar
 
 - `index.html` — sayfa yapısı ve metinler
@@ -79,7 +85,7 @@ Müşteri gelmeye başlayınca `.com` gibi bir alan adı alınabilir. GitHub Pag
 - [x] WhatsApp numarasını siteye bağla
 - [x] Örnek kartlarına gerçek fotoğraflı görünüm ekle
 - [x] Metinleri sadeleştir ve tekrarları azalt
-- [ ] Siteyi GitHub Pages'e yükle
+- [x] Siteyi GitHub Pages'e yükle
 - [ ] Linki WhatsApp durumunda ve çevrendeki esnafla paylaş
 - [ ] Gerçek müşteri işlerini ekle
 - [ ] Talep gelirse alan adı al
