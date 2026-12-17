@@ -8,6 +8,8 @@ https://zulkarneyn177.github.io/hobiweb/
 
 Kaynak deposu: https://github.com/Zulkarneyn177/hobiweb
 
+Hizmet bölgesi: Kayseri ve çevresi; Türkiye geneline uzaktan.
+
 ## Dosyalar
 
 - `index.html` — sayfa yapısı ve metinler
