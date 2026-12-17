@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zulkarneyn177.github.io/hobiweb/sitemap.xml

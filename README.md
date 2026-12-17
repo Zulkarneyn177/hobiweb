@@ -16,8 +16,19 @@ Hizmet bölgesi: Kayseri ve çevresi; Türkiye geneline uzaktan.
 - `styles.css` — tasarım, animasyonlar ve duyarlı düzen
 - `script.js` — WhatsApp bağlantıları, örnek önizleme penceresi, küçük etkileşimler
 - `favicon.svg` — sekme simgesi
+- `robots.txt` — arama motorlarına tarama izni
+- `sitemap.xml` — Google Search Console için site haritası
 - `images/` — örnek çalışmalarda kullanılan temsili fotoğraflar
 - `README.md` — bu dosya
+
+## Google'a bağlama
+
+1. Google Search Console'a gir: <https://search.google.com/search-console>
+2. Siteyi `URL öneki` yöntemiyle ekle: `https://zulkarneyn177.github.io/hobiweb/`
+3. Doğrulama için verilen HTML meta etiketini `index.html` içindeki `<head>` bölümüne ekle, commit edip yayınla.
+4. Search Console'da `sitemap.xml` adresini gönder: `https://zulkarneyn177.github.io/hobiweb/sitemap.xml`
+5. `URL İnceleme` bölümünden ana sayfa için "Dizine eklenmesini iste". Sonuç hemen değil, saatler/günler içinde gelir.
+6. Müşterinin Google Maps / İşletme Profili varsa, işletme sahibiyle birlikte `Web sitesi` alanına müşterinin site adresini ekle.
 
 ## WhatsApp numarası
 
